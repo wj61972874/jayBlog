@@ -24,7 +24,7 @@ export class AppComponent implements AfterViewInit {
       AOS.init();
       this.analyticsService.init({
         // apiEndpoint: 'http://localhost:8080/api/analytics/event-log',
-        apiEndpoint: 'https://jaygogo-aigc.top/api/analytics/event-log',
+        apiEndpoint: 'https://jayter.top/api/analytics/event-log',
         userId: localStorage.getItem('user_id') || 'anonymous',
         userRole: localStorage.getItem('user_role') || 'guest',
         trackClicks: false,

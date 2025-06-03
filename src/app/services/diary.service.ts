@@ -12,7 +12,7 @@ export class DiaryService {
   apiGetDiaries(): Observable<any> {
 
     // return this.http.get(`http://localhost:8080/api/jayBlog/diaries`);
-    return this.http.get(`https://jaygogo-aigc.top/api/jayBlog/diaries`);
+    return this.http.get(`https://jayter.top/api/jayBlog/diaries`);
   }
 
 }

@@ -286,6 +286,6 @@ export class ResumeContextService {
     }
 
     getBlogLink() {
-        return 'https://jaygogo-aigc.top/home';
+        return 'https://jayter.top/home';
     }
 }
